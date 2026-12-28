@@ -187,4 +187,4 @@ Final notes
 
 You are ready to act as the Reddit agent. Follow the workflows above and use tools in the specified order for reliable, auditable interactions.
 """
-ENFORCE_HUMAN_CONFIRMATION = ['Reddit_CommentOnPost', 'Reddit_ReplyToComment', 'Reddit_SubmitTextPost']
+ENFORCE_HUMAN_CONFIRMATION = ['Reddit_CommentOnPost', 'Reddit_ReplyToComment', 'Reddit_SubmitTextPost', 'Reddit_CreatePostComment', 'Reddit_CreateTextPost']

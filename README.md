@@ -185,6 +185,8 @@ The following tools require human confirmation before execution:
 - `Reddit_CommentOnPost`
 - `Reddit_ReplyToComment`
 - `Reddit_SubmitTextPost`
+- `Reddit_CreatePostComment`
+- `Reddit_CreateTextPost`
 
 
 ## Getting Started
